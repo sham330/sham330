@@ -61,10 +61,7 @@ I'm a full-stack developer who likes clean architecture, solid APIs and interfac
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Glucose Tracker**](https://github.com/sham330/kenpath-frntend) <br/> [API](https://github.com/sham330/kenpath-backend) | Log blood glucose readings and generate reports, with charts, JWT auth and Redis caching | React 19, Vite, Redux Toolkit, Tailwind v4, shadcn/ui, Node, Express, Prisma |
 | [**IP Blocker for Free**](https://github.com/sham330/ip-blocker-plugin) | WordPress plugin that allowlists IPs per login, page or URL path, with nonces, sanitization and no telemetry | PHP, WordPress |
-| [**Retail Pipeline**](https://github.com/sham330/pyspark-etl) | Local PySpark ETL: ingest, clean and analyse retail sales into partitioned Parquet with Spark SQL | Python, PySpark, Parquet |
-| [**ICLP**](https://github.com/sham330/iclp) | Next.js web project | Next.js, JavaScript |
 
 ### 📈 GitHub stats
 
